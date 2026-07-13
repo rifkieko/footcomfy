@@ -11,11 +11,11 @@ export function Cta() {
           <div className="absolute -bottom-16 -left-16 h-56 w-56 rounded-full bg-accent/20 blur-2xl" />
           <div className="relative mx-auto max-w-2xl">
             <h2 className="text-3xl font-bold tracking-tight text-primary-foreground text-balance sm:text-4xl">
-              Ready to Make Your Shoes Look New Again?
+              Siap Bikin Sepatumu Kinclong Lagi?
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-primary-foreground/70 text-pretty">
-              Book your service today and let our experts bring your favorite
-              pair back to life.
+              Order sekarang dan biar tim FootComfy yang bikin sepatu
+              kesayanganmu kembali bersih dan segar.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a
@@ -25,14 +25,14 @@ export function Cta() {
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-accent px-7 text-base font-semibold text-accent-foreground transition-transform hover:scale-[1.03] hover:bg-accent/90"
               >
                 <MessageCircle className="h-5 w-5" />
-                Book via WhatsApp
+                Order via WhatsApp
               </a>
               <a
-                href={`tel:${CONTACT.phone.replace(/\s/g, "")}`}
+                href={`tel:${CONTACT.phone.replace(/[-\s]/g, "")}`}
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-primary-foreground/20 bg-transparent px-7 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary-foreground/10"
               >
                 <Phone className="h-5 w-5" />
-                Call Us
+                Telepon Kami
               </a>
             </div>
           </div>

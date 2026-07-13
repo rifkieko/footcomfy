@@ -17,37 +17,42 @@ const siteUrl = "https://footcomfy.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "FootComfy — Premium Shoe Cleaning & Restoration",
+    default: "FootComfy — Jasa Cuci Sepatu Premium",
     template: "%s | FootComfy",
   },
   description:
-    "FootComfy offers professional shoe cleaning, restoration, repaint, unyellowing, and protection services with experienced technicians. Free pick-up & delivery.",
+    "FootComfy adalah jasa cuci sepatu profesional untuk sneakers, suede, kulit, sandal, dan flatshoes. Dari kotor ke kinclong, bareng FootComfy!",
   keywords: [
-    "shoe cleaning",
-    "sneaker cleaning",
-    "shoe restoration",
-    "repaint",
-    "unyellowing",
-    "leather care",
-    "suede cleaning",
+    "cuci sepatu",
+    "jasa cuci sepatu",
+    "cuci sneakers",
+    "cuci suede",
+    "cuci sepatu kulit",
+    "cuci flatshoes",
+    "laundry sepatu",
     "FootComfy",
   ],
   authors: [{ name: "FootComfy" }],
+  icons: { icon: "/images/footcomfy-logo.png" },
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "FootComfy — Premium Shoe Cleaning & Restoration",
+    title: "FootComfy — Jasa Cuci Sepatu Premium",
     description:
-      "Bring your favorite shoes back to life with professional cleaning, restoration, and protection services.",
+      "Dari kotor ke kinclong, bareng FootComfy! Jasa cuci sepatu profesional untuk sneakers, suede, kulit, sandal, dan flatshoes.",
     siteName: "FootComfy",
   },
   twitter: {
     card: "summary_large_image",
-    title: "FootComfy — Premium Shoe Cleaning & Restoration",
+    title: "FootComfy — Jasa Cuci Sepatu Premium",
     description:
-      "Bring your favorite shoes back to life with professional cleaning, restoration, and protection services.",
+      "Dari kotor ke kinclong, bareng FootComfy! Jasa cuci sepatu profesional untuk semua jenis sepatu.",
   },
   robots: { index: true, follow: true },
+};
+
+export const viewport = {
+  themeColor: "#16264a",
 };
 
 export default function RootLayout({

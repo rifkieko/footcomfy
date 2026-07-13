@@ -1,25 +1,28 @@
-export const WHATSAPP_NUMBER = "6281234567890";
+export const WHATSAPP_NUMBER = "6281321252221";
 export const WHATSAPP_MESSAGE = encodeURIComponent(
-  "Hi FootComfy! I'd like to book a shoe cleaning service.",
+  "Halo FootComfy! Saya mau order jasa cuci sepatu.",
 );
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`;
 
 export const CONTACT = {
-  email: "hello@footcomfy.com",
-  phone: "+62 812-3456-7890",
-  whatsapp: "+62 812-3456-7890",
-  instagram: "@footcomfy",
-  tiktok: "@footcomfy",
-  address: "Jl. Sudirman No. 88, Jakarta Selatan, Indonesia",
+  phone: "0813-2125-2221",
+  whatsapp: "0813-2125-2221",
+  instagram: "@foot.comfy",
+  tiktok: "@foot.comfy",
+  instagramUrl: "https://instagram.com/foot.comfy",
+  tiktokUrl: "https://tiktok.com/@foot.comfy",
+  address: "Jakarta, Indonesia",
 };
+
+export const TAGLINE = "Dari kotor ke kinclong, bareng FootComfy!";
 
 export const NAV_LINKS = [
   { label: "Home", href: "#home" },
-  { label: "Services", href: "#services" },
-  { label: "Pricing", href: "#pricing" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "About", href: "#about" },
+  { label: "Layanan", href: "#services" },
+  { label: "Harga", href: "#pricing" },
+  { label: "Galeri", href: "#gallery" },
+  { label: "Testimoni", href: "#testimonials" },
+  { label: "Cara Order", href: "#how" },
   { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
+  { label: "Kontak", href: "#contact" },
 ];

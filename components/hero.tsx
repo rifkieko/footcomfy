@@ -6,9 +6,9 @@ import { Star, MessageCircle, ArrowRight, ShieldCheck, Truck, Users } from "luci
 import { WHATSAPP_URL } from "@/lib/site";
 
 const floatingCards = [
-  { icon: Users, label: "5000+ Happy Customers", className: "left-4 top-8" },
-  { icon: ShieldCheck, label: "100% Safe Cleaning", className: "right-4 top-1/2" },
-  { icon: Truck, label: "Free Pick-up & Delivery", className: "left-6 bottom-8" },
+  { icon: Users, label: "5000+ Pelanggan Puas", className: "left-4 top-8" },
+  { icon: ShieldCheck, label: "Cuci 100% Aman", className: "right-4 top-1/2" },
+  { icon: Truck, label: "Bisa Express Sehari", className: "left-6 bottom-8" },
 ];
 
 export function Hero() {
@@ -26,7 +26,7 @@ export function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 text-sm font-medium text-primary shadow-sm"
           >
             <Star className="h-4 w-4 fill-accent text-accent" />
-            Premium Shoe Care Service
+            Jasa Cuci Sepatu Premium
           </motion.span>
 
           <motion.h1
@@ -35,7 +35,7 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.05 }}
             className="mt-6 text-4xl font-bold leading-[1.1] tracking-tight text-primary text-balance sm:text-5xl lg:text-6xl"
           >
-            Bring Your Favorite Shoes Back to Life
+            Dari Kotor ke Kinclong, Bareng FootComfy
           </motion.h1>
 
           <motion.p
@@ -44,9 +44,9 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground text-pretty"
           >
-            Professional shoe cleaning, restoration, repaint, whitening, and
-            protection services handled by experienced technicians who treat
-            every pair like their own.
+            Jasa cuci sepatu profesional untuk sneakers, suede, kulit, sandal,
+            dan flatshoes. Dikerjakan dengan teknik yang aman supaya sepatumu
+            kembali bersih dan segar seperti baru.
           </motion.p>
 
           <motion.div
@@ -62,13 +62,13 @@ export function Hero() {
               className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-accent px-7 text-base font-semibold text-accent-foreground shadow-sm transition-transform hover:scale-[1.03] hover:bg-accent/90"
             >
               <MessageCircle className="h-5 w-5" />
-              Book via WhatsApp
+              Order via WhatsApp
             </a>
             <a
-              href="#services"
+              href="#pricing"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-border bg-card px-7 text-base font-semibold text-primary transition-colors hover:bg-muted"
             >
-              See Services
+              Lihat Harga
               <ArrowRight className="h-4 w-4" />
             </a>
           </motion.div>
@@ -91,7 +91,7 @@ export function Hero() {
                 ))}
               </div>
               <p className="mt-1 text-muted-foreground">
-                Rated 4.9/5 by 5000+ customers
+                Rating 4.9/5 dari 5000+ pelanggan
               </p>
             </div>
           </div>

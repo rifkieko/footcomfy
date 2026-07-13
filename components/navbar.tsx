@@ -1,7 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
-import { Menu, X, Sparkles } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { NAV_LINKS, WHATSAPP_URL } from "@/lib/site";
 
@@ -25,10 +26,15 @@ export function Navbar() {
       }`}
     >
       <nav className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-5 md:h-20 lg:px-8">
-        <a href="#home" className="flex items-center gap-2">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-            <Sparkles className="h-5 w-5" />
-          </span>
+        <a href="#home" className="flex items-center gap-2.5">
+          <Image
+            src="/images/footcomfy-logo.png"
+            alt="FootComfy logo"
+            width={40}
+            height={40}
+            className="h-10 w-10 rounded-full object-contain"
+            priority
+          />
           <span className="text-lg font-bold tracking-tight text-primary">
             Foot<span className="text-secondary">Comfy</span>
           </span>

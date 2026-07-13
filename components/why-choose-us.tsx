@@ -12,33 +12,33 @@ import { SectionHeading } from "@/components/section-heading";
 const features = [
   {
     icon: BadgeCheck,
-    title: "Professional Technicians",
-    desc: "Certified experts with years of experience handling every type of footwear.",
+    title: "Dikerjakan Ahlinya",
+    desc: "Tim berpengalaman yang paham cara merawat setiap jenis sepatu.",
   },
   {
     icon: ShieldCheck,
-    title: "Material-Safe Cleaning",
-    desc: "Gentle, premium-grade products that protect leather, suede, canvas, and knit.",
+    title: "Aman untuk Semua Bahan",
+    desc: "Produk pembersih premium yang aman untuk kulit, suede, kanvas, dan knit.",
   },
   {
     icon: Clock,
-    title: "Fast Turnaround",
-    desc: "Most services completed within 1–3 days without compromising quality.",
+    title: "Bisa Express Sehari",
+    desc: "Butuh cepat? Ada layanan express selesai di hari yang sama.",
   },
   {
     icon: Truck,
-    title: "Pickup & Delivery",
-    desc: "Free doorstep pick-up and delivery so you never leave your home.",
+    title: "Proses Cepat & Rapi",
+    desc: "Pengerjaan rapi dan teliti supaya hasilnya maksimal setiap pasang.",
   },
   {
     icon: Wallet,
-    title: "Affordable Pricing",
-    desc: "Transparent, honest pricing with no hidden fees or surprise charges.",
+    title: "Harga Terjangkau",
+    desc: "Harga jujur dan transparan tanpa biaya tersembunyi.",
   },
   {
     icon: RefreshCcw,
-    title: "Service Warranty",
-    desc: "Not happy with the result? We'll re-clean your shoes free of charge.",
+    title: "Hasil Memuaskan",
+    desc: "Dari kotor ke kinclong, sepatumu kembali bersih dan segar.",
   },
 ];
 
